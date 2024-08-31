@@ -5,6 +5,7 @@
 - [Pengenalan Bahasa C](#pengenalan-bahasa-c)
 
     + [Statement](#statement)
+    + [Library dalam C](#library-dalam-c)
     + [Program "Hello, world."](#program-hello-world)
     + [Struktur Program](#struktur-program)
     + [Komentar](#komentar)
@@ -46,6 +47,7 @@
     + [Operator Logika](#operator-logika)
     + [Operator Bitwise](#operator-bitwise)
     + [Operator Gabungan](#operator-gabungan)
+    + [Operator Kondisional](#operator-kondisional)
     + [Operator Lain](#operator-lain)
 
 # IDE (Integrated Development Environment)
@@ -55,6 +57,10 @@ Sebelum memulai menulis kode (atau *ngoding*), kita membutuhkan IDE untuk menyed
 - [DevC++](https://www.bloodshed.net/download.html)
 - [CodeBlocks](http://www.codeblocks.org/downloads)
 
+Selain IDE, cara mudah untuk membuat program C adalah dengan menggunakan compiler online pada link berikut:
+
+- [Programriz C Online Compiler](https://www.programiz.com/c-programming/online-compiler/)
+
 # Pengenalan Bahasa C
 
 ## Statement
@@ -62,6 +68,9 @@ Sebelum memulai menulis kode (atau *ngoding*), kita membutuhkan IDE untuk menyed
 Dalam suatu program, sebuah **statement** atau pernyataan adalah intruksi/perintah yang mempunyai makna tertentu sehingga menyebabkan program tersebut dapat melakukan suatu tindakan.
 
 Analoginya, untuk berbicara kepada seseorang, kita menggunakan bahasa tertentu yang dapat dimengerti, sehingga kita dapat menyampaikan apa yang ingin disampaikan. Nah, seperti itulah statement. Apa yang kita sampaikan kepada orang lain layaknya statement pada program yang kita sampaikan kepada komputer.
+
+## Library dalam C
+Dalam pemrograman, library adalah kumpulan kode yang telah ditulis sebelumnya (berisi function, class, modul) dan dapat digunakan untuk menyelesaikan tugas-tugas tertentu sesuai yang diinginkan oleh programmer. Tujuan utama dari library adalah menyediakan solusi siap pakai, sehingga programmer tidak perlu membangun segalanya dari awal. Pada contoh berikutnya kita menggunakan library `stdio.h` yang mana untuk membantu kita dalam standard input dan output dalam bahasa pemrograman C
 
 ## Program "Hello, world."
 
@@ -163,7 +172,7 @@ diabaikan
 
 ## Keyword
 
-**Keyword** merupakan kata khusus yang telah dipesan (reserved) pada bahasa pemograman. Kata-kata khusus tersebut mempunyai makna tersendiri bagi compiler, dan kata-kata tersebut merupakan bagian dari sintaks dan tidak dapat digunakan sebagai identifier.
+**Keyword** merupakan kata-kata yang sudah ada di library bahasa yang digunakan pada bahasa pemograman. Kata-kata khusus tersebut mempunyai makna tersendiri bagi compiler, dan kata-kata tersebut merupakan bagian dari sintaks dan tidak dapat digunakan sebagai identifier.
 Berikut adalah daftar keyword pada bahasa C.
 
 |                 |             |             |             |
@@ -297,20 +306,20 @@ Bilangan real (floating) dituliskan dengan menggunakan pemisah tanda titik (.) a
 
 Literal karakter dituliskan dengan mengapitnya menggunakan tanda petik. Misalnya karakter A ditulis ‘A’. Selain karakter normal, terdapat karakter khusus dalam bahasa C yang mempunyai fungsi-fungsi khusus atau karakter yang tidak bisa begitu saja dituliskan dengan bentuk aslinya. Misalnya, “new line” direpresentasikan dengan ‘\n’, simbol backslash direpresentasikan dengan ‘\\’. Karakter-karakter tersebut disebut dengan escape sequence. Berikut adalah escape sequence yang terdapat dalam bahasa C.
 
-| Escape Sequence | Karakter            |
-|-----------------|:--------------------|
-| `\b`            | Backspace           |
-| `\f`            | Form feed           |
-| `\n`            | Newline             |
-| `\r`            | Return              |
-| `\t`            | Tab horisontal      |
-| `\v`            | Tab vertikal        |
-| `\\`            | Backslash           |
-| `\’`            | Tanda petik         |
-| `\”`            | Tanda petik dua     |
-| `\?`            | Tanda tanya         |
-| `\0`            | Karakter null       |
-| `\b`            | Backspace           |
+| Escape Sequence | Karakter                                  |
+|-----------------|:------------------------------------------|
+| `\b`            | Backspace                                 |
+| `\f`            | Form feed (semacam new page dalam word)   |
+| `\n`            | Newline                                   |
+| `\r`            | Return                                    |
+| `\t`            | Tab horisontal                            |
+| `\v`            | Tab vertikal                              |
+| `\\`            | Backslash                                 |
+| `\’`            | Tanda petik                               |
+| `\”`            | Tanda petik dua                           |
+| `\?`            | Tanda tanya                               |
+| `\0`            | Karakter null                             |
+| `\b`            | Backspace                                 |
 
 
 ### String
@@ -877,6 +886,26 @@ Misal 12 dan 5. Representasi 12 dan 5 dalam basis biner adalah 12 = (1100) dan 5
 | >>=	   | `a >>= b` |	`a = a >> b`     |
 | <<=	   | `a <<= b` |	`a = a << b`     |
 
+## Operator Kondisional
+
+Operator ternary juga dikenal sebagai **conditional operator (? :)**, merupakan operator yang digunakan **untuk mengekspresikan boolean (True or False)**. Operator ini merupakan sebuah **alternatif pengganti untuk statement if-then-else yang akan ada pada modul berikutnya**. perator ini mengambil tiga operand: 
+- kondisi boolean yang dievaluasi 
+- ekspresi yang dieksekusi jika kondisi tersebut benar
+- ekspresi yang dieksekusi jika kondisi tersebut salah
+Jadi operator ternary ini bisa dianggap sebagai trigger ketika suatu kode telah memenuhi kondisi benar atau salah saat dijalankan. Cara penulisan operator ternary adalah sebagai berikut
+
+```
+kondisi boolean yang dievaluasi ? ekspresi yang dieksekusi jika kondisi benar : ekspresi yang dieksekusi jika kondisi salah
+```
+
+contohnya adalah sebagai berikut
+
+```c
+int umur = 18
+umur >= 18 ? printf("Cukup Umur") : printf("Dibawah Umur");
+printf("%s", umur >= 18 ? "Cukup Umur" : "Dibawah Umur");
+```
+
 ## Operator Lain
 
 Selain operator-operator yang telah dijelaskan sebelumnya, terdapat beberapa operator lain yang terdapat pada bahasa C. Berikut penjelasannya.
@@ -907,10 +936,6 @@ printf("%d\n", &var);
 Berbeda dari operator address-of (`&`), operator deference (`*`) mengembalikan nilai dari variabel pointer (akan dijelaskan pada modul pointer).
 
 > Meskipun menggunakan simbol yang sama seperti operator perkalian, operator deference mempunyai fungsi yang benar-benar berbeda dari operator perkalian.
-
-### Operator Kondisional (` ? : `)
-
-Operator kondisial merupakan satu-satunya operator ternary (bekerja pada tiga operan) dalam bahasa C. Fungsi dari operator kondisional layaknya percabangan menggunakan `if - else` (akan dijelaskan pada modul percabangan).
 
 ### Operator Koma (`,`)
 
