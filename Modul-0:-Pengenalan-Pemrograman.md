@@ -892,6 +892,7 @@ Operator ternary juga dikenal sebagai **conditional operator (? :)**, merupakan 
 - kondisi boolean yang dievaluasi 
 - ekspresi yang dieksekusi jika kondisi tersebut benar
 - ekspresi yang dieksekusi jika kondisi tersebut salah
+
 Jadi operator ternary ini bisa dianggap sebagai trigger ketika suatu kode telah memenuhi kondisi benar atau salah saat dijalankan. Cara penulisan operator ternary adalah sebagai berikut
 
 ```
