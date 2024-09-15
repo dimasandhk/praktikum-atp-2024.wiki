@@ -1,16 +1,16 @@
-- [Control Flow](https://github.com/afif1731/PraktikumATP2023/wiki/Modul-1:-Percabangan#control-flow)
+- [Control Flow]
 
-- [Percabangan](https://github.com/afif1731/PraktikumATP2023/wiki/Modul-1:-Percabangan#percabangan)
+- [Percabangan]
 
-     - [If](https://github.com/afif1731/PraktikumATP2023/wiki/Modul-1:-Percabangan#percabangan-if)
+     - [If]
 
-     - [If-Else](https://github.com/afif1731/PraktikumATP2023/wiki/Modul-1:-Percabangan#percabangan-if-else)
+     - [If-Else])
 
-     - [If-Else if](https://github.com/afif1731/PraktikumATP2023/wiki/Modul-1:-Percabangan#percabangan-if-elseif)
+     - [If-Else if]
 
-     - [Switch-Case](https://github.com/afif1731/PraktikumATP2023/wiki/Modul-1:-Percabangan#percabangan-switch-case)
+     - [Switch-Case]
 
-     - [Operator Kondisional ( ? : )](https://github.com/afif1731/PraktikumATP2023/wiki/Modul-1:-Percabangan#operator-kondisional--)
+     - [Operator Kondisional ( ? : )]
 
-- [Soal Latihan](https://github.com/afif1731/PraktikumATP2023/wiki/Modul-1:-Percabangan#soal-latihan)
+- [Soal Latihan]
 
