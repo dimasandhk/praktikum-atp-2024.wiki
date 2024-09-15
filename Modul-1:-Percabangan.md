@@ -6,9 +6,9 @@
 
      - [If](#percabangan-if)
 
-     - [If-Else])
+     - [If-Else])(#percabangan-if-else)
 
-     - [If-Else if]
+     - [If-Else if](#percabangan-if-else-if)
 
      - [Switch-Case]
 
@@ -112,3 +112,5 @@ Output
 ```
 V
 ```
+
+## Percabangan If-Else if
