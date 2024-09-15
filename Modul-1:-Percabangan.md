@@ -1,8 +1,8 @@
 ## Daftar Isi
 
-- [Control Flow]
+- [Control Flow](#control-flow)
 
-- [Percabangan]
+- [Percabangan](#percabangan)
 
      - [If](#percabangan-if)
 
@@ -65,3 +65,30 @@ Output
 ```
 Lampu Indikator menyala!
 ```
+
+## Percabangan If-Else
+
+Sintaks yang digunakan dalam percabangan menggunakan if-else adalah sebagai berikut.
+
+```
+if (<Ekspresi/Kondisi>) {
+
+    // Kode yang akan dieksekusi jika kondisi tersebut benar
+
+} else {
+
+    // Kode yang akan dieksekusi jika kondisi tersebut salah
+
+}
+```
+
+Cara kerja percabangan if-else yaitu memeriksa kondisi dalam if.
+
+  - Jika kondisi tersebut bernilai TRUE (1), Program akan menjalankan kode di dalam bracket if.
+  - Sebaliknya jika kondisi tersebut bernilai FALSE (0), kode di bawah else lah yang akan dijalankan.
+Sebagai contoh, kita ingin mencari tahu apakah seseorang absen dari kelas atau tidak. Apabila ia tidak hadir, maka absensinya akan dicoret (bernilai X), dan apabila hadir, maka absensinya akan di centang (bernilai V).
+
+Sehingga dari kasus tersebut, didapat dua alternatif kondisi.
+
+  - Apabila ia hadir, maka muncul V
+  - Apabila ia tidak hadir, maka muncul X
