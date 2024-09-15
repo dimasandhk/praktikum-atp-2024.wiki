@@ -200,16 +200,16 @@ int main()
     return 0;
 }
 ```
-Dalam contoh di atas, ekspresi yang digunakan adalah **PlatNomor**, di mana case-case nya adalah, huruf plat nomor tersebut, **L, B, D, N, dan sebagainya**.
+Dalam contoh di atas, ekspresi yang digunakan adalah **PlatNomor**, di mana case-case nya adalah, huruf plat nomor tersebut, L, B, D, N, dan sebagainya.
 
-## Operator Kondisional (? :)
+## Operator Kondisional (```? :```)
 
 Operator kondisional mempunyai bentuk sintaks sebagai berikut:
 
 ```c
 (ekspresi/kondisi) ? (ekspresi jika TRUE) : (ekspresi jika FALSE);
 ```
-Operator kondisional adalah satu-satunya operator ternary dalam bahasa C. Operator kondisional bertingkah seperti layaknya percabangan if - else. Ekspresi/kondisi yang akan dievaluasi diletakkan sebelum tanda tanya (?). Apabila menghasilkan TRUE, maka program akan mengeksekusi bagian di kiri tanda titik dua. Jika FALSE, akan mengeksekusi bagian di kanan tanda titik dua.
+Operator kondisional adalah satu-satunya operator ternary dalam bahasa C. Operator kondisional bertingkah seperti layaknya percabangan ```if - else```. Ekspresi/kondisi yang akan dievaluasi diletakkan sebelum tanda tanya (```?```). Apabila menghasilkan **TRUE**, maka program akan mengeksekusi bagian di kiri tanda titik dua. Jika **FALSE**, akan mengeksekusi bagian di kanan tanda titik dua.
 
 Contoh:
 ```c
