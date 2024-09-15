@@ -1,8 +1,8 @@
 # Daftar Isi
 
-- [Control Flow](#Control-Flow)
+- [Control Flow](#control-flow)
 
-- [Percabangan](#Percabangan)
+- [Percabangan](#percabangan)
 
      - [If]
 
