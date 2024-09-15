@@ -92,3 +92,23 @@ Sehingga dari kasus tersebut, didapat dua alternatif kondisi.
 
   - Apabila ia hadir, maka muncul V
   - Apabila ia tidak hadir, maka muncul X
+
+```
+#include <stdio.h>
+#define DATANG 1
+
+int main()
+{
+    int hadir = DATANG;
+    if (hadir) // Jika orang tersebut hadir
+    {
+        printf("V\n");
+    } else {
+        printf("X\n");
+    }
+}
+```
+Output
+```
+V
+```
