@@ -1,10 +1,10 @@
-# Daftar Isi
+## Daftar Isi
 
-- [Control Flow](#control-flow)
+- [Control Flow]
 
-- [Percabangan](#percabangan)
+- [Percabangan]
 
-     - [If]
+     - [If](#percabangan-if)
 
      - [If-Else])
 
@@ -24,7 +24,7 @@ Control Flow adalah cara kita mengatur jalan penyataan, instruksi, dan pemanggil
 
 Percabangan memungkinkan kita untuk menentukan kode manakah yang akan kita eksekusi berdasarkan suatu kondisi. Percabangan di bahasa C ada 4, yaitu ```if```, ```if-else```, ```if-else if```, dan ```switch```.
 
-# Percabangan If
+## Percabangan If
 
 Sintaks yang digunakan dalam percabangan menggunakan ```if``` adalah sebagai berikut.
 
