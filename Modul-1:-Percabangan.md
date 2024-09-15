@@ -6,11 +6,11 @@
 
      - [If](#percabangan-if)
 
-     - [If-Else])(#percabangan-if-else)
+     - [If-Else](#percabangan-if-else)
 
      - [If-Else if](#percabangan-if-else-if)
 
-     - [Switch-Case]
+     - [Switch-Case](#percabangan-switch-case)
 
      - [Operator Kondisional ( ? : )]
 
@@ -114,3 +114,24 @@ V
 ```
 
 ## Percabangan If-Else if
+Sintaks yang digunakan dalam percabangan menggunakan ```if-else if``` adalah sebagai berikut.
+```
+if (<Ekspresi/Kondisi>) {
+
+    // Kode yang akan dieksekusi jika kondisi tersebut benar
+
+}else if (<Ekspresi/Kondisi>) {
+
+    // Kode yang akan dieksekusi jika kondisi tersebut salah
+
+}
+// Boleh menambahkan else{} apabila perlu
+```
+
+Cara kerja percabangan if-else yaitu memeriksa kondisi dalam if.
+
+   - Jika kondisi tersebut bernilai TRUE (1), Program akan menjalankan kode di dalam bracket if.
+   - Apabila kondisi pertama tidak memenuhi, maka ia akan memerika kondisi didalam else-if, apabila bernilai TRUE (1), maka ia akan menjalankan perintah dalam bracket tersebut, apabila tidak maka ia akan menjalankan sequence selanjutnya.
+   - Apabila kita menyediakan statement else diakhir, maka ketika seluruh kondisi if dan else-if tidak memenuhi atau FALSE (0), maka secara otomatis ia akan menjalankan perintah di dalam else tersebut.
+
+## Percabangan Switch-Case
