@@ -15,11 +15,10 @@
      - [Operator Kondisional ( ? : )](#operator-kondisional--)
 
 
-- [Soal Latihan]
 
 # Control Flow
 
-Control Flow adalah cara kita mengatur jalan penyataan, instruksi, dan pemanggilan fungsi suatu program. Tanpa control flow, program kita hanya bergerak dari atas ke bawah saja (sequential). Control flow bahasa C ada 2, yaitu percabangan (selection) dan perulangan (repetition). Di Modul ini, kita akan memfokuskan pembahasan di percabangan terlebih dahulu.
+Control Flow adalah cara kita mengatur jalan penyataan, instruksi, dan pemanggilan fungsi suatu program. Tanpa control flow, program kita hanya bergerak dari atas ke bawah saja **(sequential)**. Control flow bahasa C ada 2, yaitu percabangan (selection) dan perulangan (repetition). Di Modul ini, kita akan memfokuskan pembahasan di percabangan terlebih dahulu.
 
 # Percabangan
 
@@ -29,12 +28,14 @@ Percabangan memungkinkan kita untuk menentukan kode manakah yang akan kita eksek
 
 Sintaks yang digunakan dalam percabangan menggunakan ```if``` adalah sebagai berikut.
 
-```
+```c
+
 if (<Ekspresi/Kondisi>) {
 
     // Kode yang akan dieksekusi jika kondisi tersebut benar
 
 }
+
 ```
 
 Cara kerja percabangan if yaitu memeriksa dan mengevaluasi suatu kondisi untuk menentukan apakah instruksi selanjutnya dalam bracket akan dijalankan atau tidak oleh program.
@@ -49,7 +50,7 @@ Sebagai contoh, di dashboard mobil terdapat indikator bahan bakar yang akan meny
 Pada kasus ini terdapat kondisi
 
    - Jika bahan bakar kurang dari 10 liter maka nyalakan lampu indikator.
-``` #include <stdio.h>
+```c #include <stdio.h>
 int main()
 {
     int gasoline = 0;
@@ -71,7 +72,7 @@ Lampu Indikator menyala!
 
 Sintaks yang digunakan dalam percabangan menggunakan if-else adalah sebagai berikut.
 
-```
+```c
 if (<Ekspresi/Kondisi>) {
 
     // Kode yang akan dieksekusi jika kondisi tersebut benar
@@ -94,7 +95,7 @@ Sehingga dari kasus tersebut, didapat dua alternatif kondisi.
   - Apabila ia hadir, maka muncul V
   - Apabila ia tidak hadir, maka muncul X
 
-```
+```c
 #include <stdio.h>
 #define DATANG 1
 
@@ -116,7 +117,7 @@ V
 
 ## Percabangan If-Else if
 Sintaks yang digunakan dalam percabangan menggunakan ```if-else if``` adalah sebagai berikut.
-```
+```c
 if (<Ekspresi/Kondisi>) {
 
     // Kode yang akan dieksekusi jika kondisi tersebut benar
@@ -140,7 +141,7 @@ Cara kerja percabangan if-else yaitu memeriksa kondisi dalam if.
 Selain penggunaan statement if untuk memilih diantara banyak alternatif, terdapat pula statement switch yang memiliki fungsi yang sama, untuk memilih diantara banyak alternatif berdasarkan sebuah kondisi. Kondisi pada statemen switch berisi ekspresi yang dapat menggunakan sebuah variable tunggal bertipe int atau char yang akan diperiksa nilainya di setiap blok case.
 
 Sintaks untuk Switch-Case:
-```
+```c
 switch(ekspresi) {
 
     case ekspresi-konstan:
@@ -163,7 +164,7 @@ switch(ekspresi) {
 Setiap blok, case harus ditambahkan statement break, karena apabila tidak maka ia akan tetap menjalankan blok case di bawahnya hingga bertemu break lain atau pada akhir blok switch.
 
 Contoh
-```
+```c
 #include <stdio.h>
 
 int main()
@@ -202,13 +203,13 @@ Dalam contoh di atas, ekspresi yang digunakan adalah PlatNomor, di mana case-cas
 
 Operator kondisional mempunyai bentuk sintaks sebagai berikut:
 
-```
+```c
 (ekspresi/kondisi) ? (ekspresi jika TRUE) : (ekspresi jika FALSE);
 ```
 Operator kondisional adalah satu-satunya operator ternary dalam bahasa C. Operator kondisional bertingkah seperti layaknya percabangan if - else. Ekspresi/kondisi yang akan dievaluasi diletakkan sebelum tanda tanya (?). Apabila menghasilkan TRUE, maka program akan mengeksekusi bagian di kiri tanda titik dua. Jika FALSE, akan mengeksekusi bagian di kanan tanda titik dua.
 
 Contoh:
-```
+```c
 #include <stdio.h>
 
 int main()
@@ -221,7 +222,7 @@ int main()
 }
 ```
 Program di atas ekuivalen dengan:
-```
+```c
 #include <stdio.h>
 
 int main()
