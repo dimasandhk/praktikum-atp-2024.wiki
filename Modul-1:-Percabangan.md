@@ -1,6 +1,6 @@
 ## Daftar Isi
 
-- [Control Flow]
+- [Control Flow] 
 
 - [Percabangan]
 
@@ -59,4 +59,9 @@ int main()
         printf("Lampu Indikator menyala!\n");
     }
 }
+```
+Output
+
+```
+Lampu Indikator menyala!
 ```
