@@ -1,3 +1,5 @@
+## Daftar Isi
+
 - [Control Flow]
 
 - [Percabangan]
