@@ -9,7 +9,6 @@
     - [Operator Dereference (\*)](#operator-dereference-)
   - [Double Pointer](#double-pointer)
   - [Pointer dan Array](#pointer-dan-array)
-  - [Memory Allocation](#memory-allocation)
   - [Memory Allocation dan Array](#memory-allocation-dan-array)
   - [Pointer dan Fungsi](#pointer-dan-fungsi)
     - [Pass by Value](#pass-by-value)
@@ -234,17 +233,9 @@ int main()
 ```
 1 2 3 4 5
 ```
-
-## Memory Allocation
+## Memory Allocation dan Array
 
 Dalam bahasa C, `malloc` (memory allocation) adalah fungsi yang digunakan untuk mengalokasikan memori secara dinamis selama runtime. Fungsi ini memungkinkan kita untuk meminta alokasi memori dengan ukuran tertentu dan mengembalikan pointer ke awal blok memori yang baru dialokasikan. Memori yang dialokasikan dengan `malloc` berada di area memori yang disebut heap, bukan di stack.
-
-Sintaks umum untuk menggunakan `malloc` adalah sebagai berikut, dan `int` bisa diganti dengan tipe data apapun yang diinginkan:
-```c
-int pointer = (int *)malloc(sizeof(int));
-```
-
-## Memory Allocation dan Array
 
 Untuk array, `malloc` memungkinkan kita menentukan ukuran array pada saat runtime, alih-alih menentukan ukuran secara statis di awal program. `malloc` mengalokasikan memori dalam bentuk blok memori kosong yang dapat diisi dengan tipe data apa pun.
 
@@ -252,7 +243,7 @@ Fungsi `malloc` membutuhkan jumlah byte yang akan dialokasikan, dan mengembalika
 
 Sintaks umum untuk menggunakan `malloc` dalam pembuatan array adalah sebagai berikut, dan `int` bisa diganti dengan tipe data apapun yang diinginkan:
 ```c
-int *arr = (int *)malloc(n * sizeof(int));
+int *array = malloc(n * sizeof(int));
 ```
 
 ## Pointer dan Fungsi
