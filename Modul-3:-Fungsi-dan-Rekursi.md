@@ -1,12 +1,19 @@
 ## Daftar Isi
 - [Fungsi](#fungsi)
-   + [Pendefinisian Fungsi](#pendefinisian-fungsi)
-   + [Prototipe Fungsi](#prototipe-fungsi)
-   + [Parameter Fungsi](#parameter-fungsi)
-   + [Nilai *return* Fungsi](#nilai-return-fungsi)
+  - [Pengenalan Fungsi](#pengenalan-fungsi)
+  - [Tujuan Fungsi](#tujuan-fungsi)
+  - [Pendefinisian Fungsi](#pendefinisian-fungsi)
+  - [Prototipe Fungsi](#prototipe-fungsi)
+  - [Parameter Fungsi](#parameter-fungsi)
+  - [Pemanggilan Fungsi](#pemanggilan-fungsi)
+  - [Nilai *return* Fungsi](#nilai-return-fungsi)
 - [Fungsi Rekursif](#fungsi-rekursif)
-   + [*Recursive Case* dan *Base Case*](#recursive-case-dan-base-case)
+  - [Pengenalan Rekursi](#pengenalan-rekursi)
+  - [*Recursive Case* dan *Base Case*](#recursive-case-dan-base-case)
 - [Soal Latihan](#soal-latihan)
+  - [Soal 1](#soal-1)
+  - [Soal 2](#soal-2)
+  - [Soal 3](#soal-3)
 
 ***
 

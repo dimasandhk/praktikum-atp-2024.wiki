@@ -1,17 +1,29 @@
 ## Daftar Isi
 - [Pointer](#pointer)
-   + [Alamat Memori](#alamat-memori)
-   + [Pengenalan Pointer](#pengenalan-pointer)
-   + [Double Pointer](#double-pointer)
-   + [Pointer dan Array](#pointer-dan-array)
-   + [Pointer dan Fungsi](#pointer-dan-fungsi)
+  - [Alamat Memori](#alamat-memori)
+    - [Operator Address-Of (\&)](#operator-address-of-)
+  - [Pengenalan Pointer](#pengenalan-pointer)
+    - [Deklarasi Variabel Pointer](#deklarasi-variabel-pointer)
+    - [Inisialisasi Variabel Pointer](#inisialisasi-variabel-pointer)
+    - [Assignment Variabel Pointer](#assignment-variabel-pointer)
+    - [Operator Dereference (\*)](#operator-dereference-)
+  - [Double Pointer](#double-pointer)
+  - [Pointer dan Array](#pointer-dan-array)
+  - [Memory Allocation](#memory-allocation)
+  - [Memory Allocation dan Array](#memory-allocation-dan-array)
+  - [Pointer dan Fungsi](#pointer-dan-fungsi)
+    - [Pass by Value](#pass-by-value)
+    - [Pass by Address/Reference](#pass-by-addressreference)
 - [Struct](#struct)
-   + [Pengenalan Struct](#pengenalan-struct)
-   + [Deklarasi Struct](#deklarasi-struct)
-   + [Variabel Struct](#variabel-struct)
-   + [Akses Member Struct](#akses-member-struct)
-   + [Array of Struct](#array-of-struct)
+  - [Pengenalan Struct](#pengenalan-struct)
+    - [Deklarasi Struct](#deklarasi-struct)
+    - [Variabel Struct](#variabel-struct)
+    - [Akses Member Struct](#akses-member-struct)
+    - [Array of Struct](#array-of-struct)
 - [Soal Latihan](#soal-latihan)
+  - [Soal 1](#soal-1)
+  - [Soal 2](#soal-2)
+  - [Soal 3](#soal-3)
 
 ***
 
@@ -221,6 +233,26 @@ int main()
 **Output**
 ```
 1 2 3 4 5
+```
+
+## Memory Allocation
+
+Dalam bahasa C, `malloc` (memory allocation) adalah fungsi yang digunakan untuk mengalokasikan memori secara dinamis selama runtime. Fungsi ini memungkinkan kita untuk meminta alokasi memori dengan ukuran tertentu dan mengembalikan pointer ke awal blok memori yang baru dialokasikan. Memori yang dialokasikan dengan `malloc` berada di area memori yang disebut heap, bukan di stack.
+
+Sintaks umum untuk menggunakan `malloc` adalah sebagai berikut, dan `int` bisa diganti dengan tipe data apapun yang diinginkan:
+```c
+int pointer = (int *)malloc(sizeof(int));
+```
+
+## Memory Allocation dan Array
+
+Untuk array, `malloc` memungkinkan kita menentukan ukuran array pada saat runtime, alih-alih menentukan ukuran secara statis di awal program. `malloc` mengalokasikan memori dalam bentuk blok memori kosong yang dapat diisi dengan tipe data apa pun.
+
+Fungsi `malloc` membutuhkan jumlah byte yang akan dialokasikan, dan mengembalikan pointer ke blok memori yang dialokasikan. Biasanya, kita menggunakan operator `sizeof` untuk menentukan jumlah byte yang diperlukan untuk tipe data tertentu.
+
+Sintaks umum untuk menggunakan `malloc` dalam pembuatan array adalah sebagai berikut, dan `int` bisa diganti dengan tipe data apapun yang diinginkan:
+```c
+int *arr = (int *)malloc(n * sizeof(int));
 ```
 
 ## Pointer dan Fungsi
@@ -482,13 +514,13 @@ NICE TRY
 Sample Input
 ```
 7 330
-Ahnaf C 100
-Azril C 90
-Yuni A 90
-Azril B 50
-Ahnaf E 100
-Yuni C 100
-Yuni D 100
+Amoes C 100
+Rafi C 90
+Haidar A 90
+Rafi B 50
+Amoes E 100
+Haidar C 100
+Haidar D 100
 ```
 Sample Output
 ```
